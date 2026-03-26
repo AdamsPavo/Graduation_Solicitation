@@ -1,0 +1,392 @@
+/* Graduation Support Fund - External Stylesheet */
+
+/* ========== BASE & RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #4a0404 0%, #800020 50%, #722f37 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+@media (min-width: 640px) {
+    body {
+        padding: 2rem;
+    }
+}
+
+/* ========== TYPOGRAPHY ========== */
+.serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* ========== LAYOUT ========== */
+.container {
+    max-width: 42rem;
+    width: 100%;
+    position: relative;
+}
+
+/* ========== GLASS CARD ========== */
+.glass-card {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 1.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    animation: float 6s ease-in-out infinite;
+}
+
+/* ========== HEADER SECTION ========== */
+.header {
+    background: linear-gradient(135deg, #4a0404 0%, #800020 100%);
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-decoration {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.header-decoration svg {
+    width: 100%;
+    height: 100%;
+}
+
+.header-content {
+    position: relative;
+    z-index: 10;
+}
+
+.icon-wrapper {
+    display: inline-block;
+    padding: 0.75rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 9999px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+.icon-wrapper svg {
+    width: 2rem;
+    height: 2rem;
+    color: #d4af37;
+    fill: currentColor;
+}
+
+.title {
+    font-size: 1.875rem;
+    color: white;
+    font-weight: 600;
+    font-style: italic;
+}
+
+@media (min-width: 640px) {
+    .title {
+        font-size: 2.25rem;
+    }
+}
+
+.subtitle {
+    color: #d4af37;
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+}
+
+/* ========== CONTENT SECTION ========== */
+.content {
+    padding: 2rem;
+}
+
+@media (min-width: 640px) {
+    .content {
+        padding: 3rem;
+    }
+}
+
+/* ========== PROFILE IMAGE ========== */
+.profile-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.profile-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.profile-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    background: linear-gradient(to right, #7a001f, #3d000f);
+    border-radius: 0.75rem;
+    filter: blur(8px);
+    opacity: 0.3;
+    transition: opacity 0.5s ease;
+}
+
+.profile-wrapper:hover::before {
+    opacity: 0.8;
+}
+
+.profile-image-container {
+    position: relative;
+    width: 12rem;
+    height: 15rem;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    border: 4px solid rgba(122, 0, 31, 0.4);
+    box-shadow: 0 10px 25px rgba(122, 0, 31, 0.3);
+    background-color: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.profile-wrapper:hover .profile-image-container {
+    transform: translateY(-8px) scale(1.05);
+}
+
+.profile-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ========== MESSAGE SECTION ========== */
+.message-section {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.message-text {
+    color: #1f2937;
+    font-size: 1.125rem;
+    line-height: 1.75;
+    margin-bottom: 1rem;
+}
+
+.quote-box {
+    border-left: 4px solid #800020;
+    padding-left: 1.5rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    background-color: rgba(254, 242, 242, 0.5);
+    border-radius: 0 0.5rem 0.5rem 0;
+    text-align: left;
+}
+
+.quote-text {
+    color: #4a0404;
+    font-style: italic;
+    font-size: 1.25rem;
+    line-height: 1.75;
+}
+
+.signature {
+    color: #800020;
+    font-size: 0.875rem;
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+/* ========== QR CODE SECTION ========== */
+.qr-section {
+    background: linear-gradient(to bottom, #fef2f2, #ffffff);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(128, 0, 32, 0.2);
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.qr-header {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.qr-title {
+    color: #4a0404;
+    font-weight: 600;
+    font-size: 1.125rem;
+    margin-bottom: 0.25rem;
+}
+
+.qr-subtitle {
+    color: rgba(128, 0, 32, 0.7);
+    font-size: 0.875rem;
+}
+
+.qr-container {
+    display: flex;
+    justify-content: center;
+}
+
+.qr-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.qr-image-container {
+    width: 12rem;
+    height: 12rem;
+    border-radius: 0.75rem;
+    border: 2px solid rgba(128, 0, 32, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.qr-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0.75rem;
+}
+
+/* Decorative corners */
+.corner {
+    position: absolute;
+    width: 1rem;
+    height: 1rem;
+    border-color: #800020;
+    border-style: solid;
+}
+
+.corner-tl {
+    top: -8px;
+    left: -8px;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-top-left-radius: 0.5rem;
+}
+
+.corner-tr {
+    top: -8px;
+    right: -8px;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-top-right-radius: 0.5rem;
+}
+
+.corner-bl {
+    bottom: -8px;
+    left: -8px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-bottom-left-radius: 0.5rem;
+}
+
+.corner-br {
+    bottom: -8px;
+    right: -8px;
+    border-bottom-width: 2px;
+    border-right-width: 2px;
+    border-bottom-right-radius: 0.5rem;
+}
+
+/* Payment badges */
+.payment-badges {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.badge {
+    padding: 0.25rem 0.75rem;
+    background-color: rgba(128, 0, 32, 0.1);
+    color: #800020;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border: 1px solid rgba(128, 0, 32, 0.2);
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(128, 0, 32, 0.1);
+    text-align: center;
+}
+
+.footer-text {
+    color: rgba(128, 0, 32, 0.8);
+    font-size: 0.75rem;
+}
+
+/* ========== FLOATING DECORATIONS ========== */
+.floating-decoration {
+    position: fixed;
+    border-radius: 9999px;
+    background-color: rgba(255, 255, 255, 0.05);
+    filter: blur(16px);
+    pointer-events: none;
+}
+
+.floating-decoration-1 {
+    top: 2.5rem;
+    left: 2.5rem;
+    width: 5rem;
+    height: 5rem;
+}
+
+.floating-decoration-2 {
+    bottom: 2.5rem;
+    right: 2.5rem;
+    width: 8rem;
+    height: 8rem;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(128, 0, 32, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 40px rgba(128, 0, 32, 0.5);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
